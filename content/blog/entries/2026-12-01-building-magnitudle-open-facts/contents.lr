@@ -1,0 +1,69 @@
+title: Building Magnitudle, an estimation game on openly licensed facts
+---
+categories:
+community
+open-source
+---
+author: VioletSinclair
+---
+pub_date: 2026-12-01
+---
+body:
+
+Most of us are surprisingly bad at guessing how big or heavy everyday
+things are. Ask a room of people how tall the Eiffel Tower is, or how
+much a blue whale weighs, and the answers spread across an order of
+magnitude. That gap between intuition and reality is exactly what makes
+estimation fun to play with, so I built Magnitudle,
+a small browser game where you guess the size and weight of everyday
+things and learn the real numbers as you go.
+
+## The game
+
+Magnitudle runs entirely in the browser, with no install. It has two
+main modes, Size It Up and Weigh It Up, plus a daily question that is
+the same for every player that day. A lightweight daily version also
+exists as a browser extension, so the habit takes under a minute.
+
+Under the hood it is deliberately simple: a bank of questions, each
+with four options and a short fact that explains the answer. The daily
+question is picked deterministically from the date, scores and streaks
+live only in local storage, and there is no tracking. Keeping the
+moving parts few means the interesting part, the facts themselves,
+gets the attention.
+
+## Why the facts are openly licensed
+
+A game like this is only as good as its facts, and facts want to be
+shared. Teachers reuse them in classrooms, quiz makers borrow them,
+and other game developers build on them. So the question bank behind
+the game is released as Magnitudle Open Facts under a
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) licence.
+Anyone can reuse the facts, including commercially, as long as they
+credit the source. Each entry carries the question, the answer, and
+the one line explanation players see after guessing, so a teacher can
+lift a fact straight into a lesson and a developer can build a new
+game mode on top.
+
+Open licensing also improves the data. When the facts are public,
+errors get spotted and fixed in the open instead of hiding inside a
+closed game. Contributions of new facts, corrections, and
+translations are welcome in the
+[dataset repository](https://github.com/scarletthayes487/magnitudle-open-facts).
+
+## Making a visual game accessible
+
+One open question I am still working on: estimation games are visual
+by nature, so a player who cannot see images well is locked out of
+the fun. I have been exploring text descriptions, sound cues, and a
+mode that leans less on pictures, and I recently asked the W3C Games
+Community Group how other web game makers approach this. If you have
+built accessible guessing or estimation games, I would love to hear
+what worked.
+
+## Try it, reuse it
+
+You can play at [magnitudle](https://www.magnitudle.net/), and the
+open facts dataset is free to reuse under CC BY 4.0. If you build
+something with it, a classroom activity, a quiz, another game, that
+is exactly what it is for.
